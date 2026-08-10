@@ -1,0 +1,66 @@
+# Theme Configuration for Industry 4.0 Predictive Maintenance System
+
+themes:
+  dark:
+    name: Dark Mode
+    description: Cyber-minimalist dark theme with neon accents
+    
+    colors:
+      background_primary: "#0F1115"
+      background_secondary: "#121418"
+      container_fill: "#1B1E24"
+      container_fill_alt: "#21252D"
+      border_color: "#2C303B"
+      
+      accent_primary: "#D0F235"
+      accent_secondary: "#CCFF00"
+      accent_danger: "#FF6B00"
+      accent_warning: "#FFA500"
+      accent_success: "#00FF88"
+      
+      text_primary: "#FFFFFF"
+      text_secondary: "#8A909D"
+      text_disabled: "#4A505A"
+      text_inverse: "#0F1115"
+    
+    effects:
+      shadow: "rgba(0, 0, 0, 0.3)"
+      glass_opacity: 0.85
+    
+    dimensions:
+      border_radius: 12
+      border_radius_large: 16
+      border_radius_small: 8
+  
+  light:
+    name: Light Mode
+    description: Clean light theme with modern styling
+    
+    colors:
+      background_primary: "#F5F5F7"
+      background_secondary: "#FFFFFF"
+      container_fill: "#FFFFFF"
+      container_fill_alt: "#F0F0F2"
+      border_color: "#E0E0E0"
+      
+      accent_primary: "#00A651"
+      accent_secondary: "#00C853"
+      accent_danger: "#FF5722"
+      accent_warning: "#FF9800"
+      accent_success: "#4CAF50"
+      
+      text_primary: "#1A1A1A"
+      text_secondary: "#666666"
+      text_disabled: "#AAAAAA"
+      text_inverse: "#FFFFFF"
+    
+    effects:
+      shadow: "rgba(0, 0, 0, 0.1)"
+      glass_opacity: 0.95
+    
+    dimensions:
+      border_radius: 12
+      border_radius_large: 16
+      border_radius_small: 8
+
+default_theme: dark

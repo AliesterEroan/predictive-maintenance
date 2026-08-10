@@ -1,0 +1,82 @@
+# User Authorization Levels and Permissions
+
+user_levels:
+  viewer:
+    level: 1
+    name: Viewer
+    permissions:
+      - view_dashboard
+    description: Read-only access to dashboard
+  
+  operator:
+    level: 2
+    name: Operator
+    permissions:
+      - view_dashboard
+      - view_predictions
+      - view_maintenance_logs
+      - basic_filtering
+    description: Can view ML predictions and maintenance logs
+  
+  technician:
+    level: 3
+    name: Technician
+    permissions:
+      - view_dashboard
+      - view_predictions
+      - view_maintenance_logs
+      - basic_filtering
+      - add_maintenance_logs
+      - upload_batch_files
+      - view_detailed_telemetry
+    description: Can add logs and upload batch files
+  
+  engineer:
+    level: 4
+    name: Engineer
+    permissions:
+      - view_dashboard
+      - view_predictions
+      - view_maintenance_logs
+      - basic_filtering
+      - add_maintenance_logs
+      - upload_batch_files
+      - view_detailed_telemetry
+      - retrain_models
+      - modify_settings
+      - access_logs
+    description: Can retrain models and modify settings
+  
+  admin:
+    level: 5
+    name: Admin
+    permissions:
+      - view_dashboard
+      - view_predictions
+      - view_maintenance_logs
+      - basic_filtering
+      - add_maintenance_logs
+      - upload_batch_files
+      - view_detailed_telemetry
+      - retrain_models
+      - modify_settings
+      - access_logs
+      - manage_users
+      - configure_security
+      - system_operations
+    description: Full system access
+
+permission_descriptions:
+  view_dashboard: View main dashboard with machine status
+  view_predictions: View ML anomaly and RUL predictions
+  view_maintenance_logs: View maintenance history
+  basic_filtering: Use basic data filters
+  add_maintenance_logs: Add new maintenance log entries
+  upload_batch_files: Upload batch data files
+  view_detailed_telemetry: View detailed sensor telemetry
+  retrain_models: Retrain ML models
+  modify_settings: Modify system settings
+  access_logs: Access system and audit logs
+  manage_users: Manage user accounts
+  configure_security: Configure security settings
+  system_operations: Perform system-level operations

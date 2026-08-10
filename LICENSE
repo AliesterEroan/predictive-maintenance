@@ -1,0 +1,117 @@
+CUSTOM LICENSE - INDUSTRY 4.0 PREDICTIVE MAINTENANCE SYSTEM
+
+Copyright (c) Aliester Eroan
+GitHub: https://github.com/AliesterEroan
+
+TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
+
+1. DEFINITIONS
+
+"License" shall mean the terms and conditions for use, reproduction, and distribution as defined by Sections 1 through 9 of this document.
+
+"Licensor" shall mean the copyright owner Aliester Eroan.
+
+"User" shall mean any individual or entity that uses, modifies, or distributes the Software.
+
+"Software" shall mean the Industry 4.0 Predictive Maintenance System and any associated documentation, code, and materials.
+
+2. GRANT OF LICENSE
+
+Subject to the terms and conditions of this License, the Licensor hereby grants to the User a perpetual, worldwide, non-exclusive, no-charge, royalty-free, irrevocable copyright license to reproduce, prepare derivative works of, publicly display, publicly perform, sublicense, and distribute the Software and such derivative works in source or object form.
+
+3. RESTRICTIONS
+
+3.1 NON-COMMERCIAL USE
+
+The User may NOT use the Software for commercial purposes. Commercial use includes, but is not limited to:
+- Selling the Software or any derivative works
+- Using the Software in a commercial product or service
+- Using the Software to generate revenue directly or indirectly
+- Offering the Software as a service (SaaS) for payment
+- Using the Software in a business environment for commercial gain
+
+3.2 NO SUBLICENSING FOR COMMERCIAL PURPOSES
+
+The User may not sublicense the Software to third parties for commercial purposes. Any sublicense must include the same non-commercial restrictions as this License.
+
+4. ATTRIBUTION REQUIREMENTS
+
+4.1 MANDATORY ATTRIBUTION
+
+All reproductions, derivative works, and distributions of the Software must include the following attribution:
+
+- The original copyright notice
+- The name of the Licensor: Aliester Eroan
+- A link to the original repository: https://github.com/AliesterEroan
+- A statement that the Software is licensed under this Custom License
+
+4.2 PLACEMENT OF ATTRIBUTION
+
+Attribution must be prominently displayed in:
+- All source code files (as comments or headers)
+- All documentation files
+- The user interface of any derivative applications
+- Any public-facing materials related to the Software
+
+5. DERIVATIVE WORKS
+
+5.1 PERMITTED DERIVATIVE WORKS
+
+The User may create derivative works of the Software, provided that:
+- The derivative works are used for non-commercial purposes only
+- The derivative works include proper attribution as specified in Section 4
+- The derivative works are licensed under the same terms as this License
+
+5.2 SHARE-ALIKE REQUIREMENT
+
+Any derivative works must be licensed under this same Custom License, including the non-commercial and attribution requirements.
+
+6. DISCLAIMER OF WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE LICENSOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+7. LIMITATION OF LIABILITY
+
+IN NO EVENT SHALL THE LICENSOR BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+8. TERMINATION
+
+8.1 AUTOMATIC TERMINATION
+
+This License and the rights granted hereunder will terminate automatically if the User fails to comply with terms of this License, including the non-commercial use restriction or attribution requirements.
+
+8.2 REINSTATEMENT
+
+Upon termination, the User must cease all use of the Software and destroy all copies, including derivative works, in their possession or control.
+
+9. MISCELLANEOUS
+
+9.1 GOVERNING LAW
+
+This License shall be governed by and construed in accordance with the laws of the jurisdiction in which the Licensor resides.
+
+9.2 SEVERABILITY
+
+If any provision of this License is held to be invalid or unenforceable, the remaining provisions shall continue in full force and effect.
+
+9.3 NO WAIVER
+
+The failure of the Licensor to exercise any right under this License shall not constitute a waiver of such right.
+
+9.4 ENTIRE AGREEMENT
+
+This License constitutes the entire agreement between the User and the Licensor with respect to the Software and supersedes all prior or contemporaneous communications, proposals, and representations, whether oral or written.
+
+---
+
+CONTACT INFORMATION
+
+For questions regarding this License or the Software, please contact:
+
+Aliester Eroan
+GitHub: https://github.com/AliesterEroan
+
+---
+
+VERSION: 1.0
+DATE: 2026

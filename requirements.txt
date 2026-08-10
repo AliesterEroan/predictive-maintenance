@@ -1,0 +1,44 @@
+# Industry 4.0 Predictive Maintenance System - Dependencies
+
+# Database
+sqlalchemy
+pymysql
+cryptography
+
+# Machine Learning
+scikit-learn
+xgboost
+pandas
+numpy
+joblib
+
+# Desktop GUI
+customtkinter
+PyQt6
+
+# Web Dashboard
+streamlit
+plotly
+
+# Data Ingestion
+openpyxl
+pyyaml
+
+# Security
+bcrypt
+pyjwt
+
+# Utilities
+requests
+pillow
+python-dotenv
+
+# AI API Integration
+openai
+
+# Testing
+pytest
+pytest-cov
+
+# Build Tools
+pyinstaller

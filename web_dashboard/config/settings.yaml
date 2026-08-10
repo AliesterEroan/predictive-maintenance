@@ -1,0 +1,24 @@
+database:
+  database: predictive_maintenance
+  host: localhost
+  password: ''
+  port: 3306
+  user: root
+ingestion:
+  anomaly_probability: 0.05
+  sensor_simulation_interval: 1.0
+logging:
+  level: INFO
+  log_file: logs/system.log
+ml:
+  auto_load_models: true
+  models_dir: ml_pipeline/models
+  retrain_interval_hours: 24
+security:
+  lockout_duration_minutes: 15
+  max_login_attempts: 5
+  secret_key: change-this-in-production
+  session_timeout_minutes: 30
+ui:
+  refresh_interval: 1.0
+  theme: dark

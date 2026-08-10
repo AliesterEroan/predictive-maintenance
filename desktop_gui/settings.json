@@ -1,0 +1,8 @@
+{
+  "theme": "dark",
+  "window_geometry": null,
+  "refresh_interval": 1.0,
+  "show_gauges": true,
+  "show_anomalies_only": false,
+  "chart_points": 100
+}

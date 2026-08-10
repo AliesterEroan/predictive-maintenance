@@ -1,0 +1,14 @@
+2026-07-27T14:52:41.526898Z 0 [System] [MY-015017] [Server] MySQL Server Initialization - start.
+2026-07-27T14:52:41.530863Z 0 [System] [MY-013169] [Server] C:\Program Files\MySQL\MySQL Server 8.4\bin\mysqld.exe (mysqld 8.4.9) initializing of server in progress as process 5972
+2026-07-27T14:52:41.554443Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2026-07-27T14:52:42.249876Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2026-07-27T14:52:44.846859Z 6 [Warning] [MY-010453] [Server] root@localhost is created with an empty password ! Please consider switching off the --initialize-insecure option.
+2026-07-27T14:52:47.365309Z 0 [System] [MY-015018] [Server] MySQL Server Initialization - end.
+2026-07-27T14:52:51.736555Z 0 [System] [MY-015015] [Server] MySQL Server - start.
+2026-07-27T14:52:51.995409Z 0 [System] [MY-010116] [Server] C:\Program Files\MySQL\MySQL Server 8.4\bin\mysqld.exe (mysqld 8.4.9) starting as process 4000
+2026-07-27T14:52:52.054064Z 1 [System] [MY-013576] [InnoDB] InnoDB initialization has started.
+2026-07-27T14:52:52.560454Z 1 [System] [MY-013577] [InnoDB] InnoDB initialization has ended.
+2026-07-27T14:52:53.061230Z 0 [Warning] [MY-010068] [Server] CA certificate ca.pem is self signed.
+2026-07-27T14:52:53.061500Z 0 [System] [MY-013602] [Server] Channel mysql_main configured to support TLS. Encrypted connections are now supported for this channel.
+2026-07-27T14:52:53.108491Z 0 [System] [MY-011323] [Server] X Plugin ready for connections. Bind-address: '::' port: 33060
+2026-07-27T14:52:53.108578Z 0 [System] [MY-010931] [Server] C:\Program Files\MySQL\MySQL Server 8.4\bin\mysqld.exe: ready for connections. Version: '8.4.9'  socket: ''  port: 3306  MySQL Community Server - GPL.

@@ -1,0 +1,58 @@
+# Industry 4.0 Predictive Maintenance System Configuration
+
+database:
+  type: sqlite
+  host: localhost
+  port: 3306
+  user: root
+  password: root
+  database: predictive_maintenance
+  sqlite_path: data/predictive_maintenance.db
+
+security:
+  secret_key: change-this-secret-key-in-production
+  session_timeout_minutes: 30
+  max_login_attempts: 5
+  lockout_duration_minutes: 15
+
+ai:
+  enabled: true
+  provider: openai
+  api_key: ""  # Set your OpenAI API key here or use OPENAI_API_KEY environment variable
+  model: gpt-3.5-turbo
+  temperature: 0.7
+  max_tokens: 500
+  fallback_to_rules: true
+
+ingestion:
+  sensor_simulation_interval: 1.0
+  anomaly_probability: 0.05
+  batch_file_max_size_mb: 100
+
+ml:
+  models_dir: ml_pipeline/models
+  auto_load_models: true
+  retrain_interval_hours: 24
+  min_training_samples: 1000
+
+ui:
+  theme: dark
+  refresh_interval: 1.0
+  max_chart_points: 1000
+
+logging:
+  level: INFO
+  log_file: logs/system.log
+  max_log_size_mb: 10
+  backup_count: 5
+
+scheduler:
+  enabled: true
+  check_interval_seconds: 1.0
+
+monitor:
+  enabled: true
+  check_interval_seconds: 5.0
+  cpu_threshold: 80
+  memory_threshold: 85
+  disk_threshold: 90
