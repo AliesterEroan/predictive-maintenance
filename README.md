@@ -1,5 +1,10 @@
 # 🏭 Industry 4.0 Predictive Maintenance System v1.0.0
 
+<div align="center">
+  <img src="assets/icon.png" alt="predictive_maintenance Icon" width="128">
+</div>
+
+
 ![Version](https://img.shields.io/badge/version-1.0.0-blue.svg)
 ![Architecture](https://img.shields.io/badge/architecture-modular-success.svg)
 ![Python](https://img.shields.io/badge/python-3.10+-yellow.svg)
